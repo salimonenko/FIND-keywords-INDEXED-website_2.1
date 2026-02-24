@@ -1,0 +1,14 @@
+\!Readme.txt|0
+\common_functions.php|1
+\dic_sorting.php|2
+\file_FINDER.php|3
+\file_INDEXER.php|4
+\files.txt|5
+\keywords_FINDER.php|6
+\next_string.txt|7
+\parametrs.php|8
+\predlogi.txt|9
+\predlogi_DATA.txt|10
+\FUZZY\!Readme.txt|11
+\FUZZY\keywords_FINDER_fuzzy.php|12
+\Ненужное___\okonchania.txt|13
